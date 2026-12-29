@@ -37,13 +37,13 @@ Pick some, copy them to docs/images/ and link them here.
 
 - **A real 64-bit program.** No 32-bit EXE, no emulation layer, no `fmod.dll`.
 - **LAN play** with a game list: create a game on one PC, click it on the other. Computer drivers and split-screen players can join on every PC. A network game holds one host and many guest PCs with up to 50 cars in all. Optional invitations through Steam, see [docs/15-cloud-spielstand-und-steam.md](docs/15-cloud-spielstand-und-steam.md).
-- **Split screen** for up to 4 players on one PC.
+- **Split screen** for up to 4 players on one PC, side by side, one above the other or in quarters.
 - **Controllers:** up to 4 Xbox controllers, analogue steering, rumble.
 - **Big races:** up to 50 cars in Single Race and Tournament on one PC, on tables made of up to 4 x 4 napkins.
 - **Two new tracks,** Coffee and Lemons, painted from scratch in the style of the original.
 - **A wide track,** Breakfast: one road over a table of 3 x 3 napkins, made for big fields. A tournament has thirteen races.
-- **Track editor:** build your own napkins inside the game, with road, hills, ramps, colours and gates, and race on them at once. See [docs/16-strecken-editor.md](docs/16-strecken-editor.md) (German).
-- **Turbo ram:** in Tag mode, ramming the glowing car can give you 4 to 5 times the speed for 3.5 seconds (Off, 1 in 100, 1 in 10, Always).
+- **Track editor:** build your own napkins inside the game, with road, hills, ramps, colours and gates, bridges, tunnels, loops, doors and moving parts, ice, mud and syrup, and race on them at once. See [docs/16-strecken-editor.md](docs/16-strecken-editor.md) (German).
+- **Turbo ram:** in Tag mode, ramming the glowing car can give you 2.5 times the speed for 3.5 seconds (Off, 1 in 100, 1 in 10, Always).
 - **Borderless full screen** (Alt+Enter), 16:9, anti-aliasing, new menus and HUD, intro that any key skips.
 - **Recording friendly:** a single-player race keeps running while another window is in front.
 - **Your own music** for menus and races.
@@ -136,8 +136,8 @@ The launcher tests need no internet connection; they serve a release from a loca
 
 ## Project status
 
-- Done: analysis of the original, the 64-bit memory model, big races on one PC, three new tracks, one of them wide, lap times with a ghost, first stage of the track editor, launcher.
-- Open: tests on two real PCs and with other graphics cards, long-running tests, a check of all incoming network packets with altered data, real 3D tracks (the terrain knows one height per point), bridges and moving parts in the track editor, your own tracks over the network, more players over the network.
+- Done: analysis of the original, the 64-bit memory model, big races on one PC, three new tracks, one of them wide, lap times with a ghost, two of three stages of the track editor, launcher.
+- Open: tests on two real PCs and with other graphics cards, long-running tests, a check of all incoming network packets with altered data, your own tracks over the network, more players over the network.
 - Known limits: steering by mouse depends on the frame rate, as in the original. Network games against the original 1.02 are untested.
 
 Details: [docs/00-technischer-bericht.md](docs/00-technischer-bericht.md) and [docs/10-ausbauplan.md](docs/10-ausbauplan.md). Changes per version: [CHANGELOG.md](CHANGELOG.md). How a release is made: [RELEASING.md](RELEASING.md).
