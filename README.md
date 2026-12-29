@@ -18,8 +18,6 @@ Pick some, copy them to docs/images/ and link them here.
 - [Network play and firewall](#network-play-and-firewall)
 - [Controls](#controls)
 - [Your own music](#your-own-music)
-- [Build from source](#build-from-source)
-- [Tests](#tests)
 - [Project status](#project-status)
 - [Origin and rights](#origin-and-rights)
 - [Report a problem](#report-a-problem)
@@ -92,47 +90,6 @@ Compatibility: this version plays together with the earlier build "LAN v7", then
 ## Your own music
 
 Put files into `Musik\Menu` or `Musik\Rennen` in the game folder. mp3, wav, flac, m4a, aac and wma work, up to about 19 minutes per piece. Several pieces play in random order; an empty folder means the original music.
-
-## Build from source
-
-The game and the launcher are plain C++20 and build with [Zig](https://ziglang.org/) 0.13 as the C++ compiler (`zig c++ -target x86_64-windows-gnu`). No other libraries are needed.
-
-```powershell
-# the game (about 15 seconds, afterwards only changed files)
-powershell -ExecutionPolicy Bypass -File werkzeuge\bauen.ps1 -Ziel "$env:TEMP\nr-bau"
-
-# the launcher
-powershell -ExecutionPolicy Bypass -File werkzeuge\launcher-bauen.ps1 -Ziel "$env:TEMP\nr-launcher"
-```
-
-The scripts carry a default path to `zig.exe`; pass `-Zig <path>` if yours is elsewhere. The game needs a `data` folder next to the EXE.
-
-Source layout:
-
-| Folder | Content |
-|---|---|
-| `quelltext/native` | the game |
-| `quelltext/launcher` | the launcher |
-| `werkzeuge` | build, test and release scripts |
-| `strecken` | the new tracks and the program that paints them |
-| `docs` | technical documentation (German) |
-
-Documentation, script names and script comments are German; code comments are English.
-
-## Tests
-
-```powershell
-# comparison with the original machine code (needs the original EXE and Python with unicorn)
-powershell -ExecutionPolicy Bypass -File werkzeuge\vergleich.ps1 -Ziel "$env:TEMP\nr-test" -Exe "$env:TEMP\nr-bau\NapkinRace64.exe"
-# comparison with the real game clock at 60, 144 and 299 frames per second
-powershell -ExecutionPolicy Bypass -File werkzeuge\uhrvergleich.ps1 -Ziel "$env:TEMP\nr-uhr" -Exe "$env:TEMP\nr-bau\NapkinRace64.exe"
-# menus, menu races and LAN on one PC
-powershell -ExecutionPolicy Bypass -File werkzeuge\eigentests.ps1 -Ziel "$env:TEMP\nr-eigen" -Exe "$env:TEMP\nr-bau\NapkinRace64.exe"
-# launcher and release tooling: install, update, rollback, refused releases, HTTP, window
-powershell -ExecutionPolicy Bypass -File werkzeuge\launcher-tests.ps1 -Ziel "$env:TEMP\nr-launcher-test"
-```
-
-The launcher tests need no internet connection; they serve a release from a local folder and from a small server on 127.0.0.1.
 
 ## Project status
 
