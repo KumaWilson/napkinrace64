@@ -36,13 +36,13 @@ Pick some, copy them to docs/images/ and link them here.
 **New in the 64-bit version**
 
 - **A real 64-bit program.** No 32-bit EXE, no emulation layer, no `fmod.dll`.
-- **LAN play** with a game list: create a game on one PC, click it on the other. Computer drivers and split-screen players can join on every PC. A network game holds one host and many guest PCs with up to 50 cars in all. Optional invitations through Steam, see [docs/15-cloud-spielstand-und-steam.md](docs/15-cloud-spielstand-und-steam.md).
+- **LAN play** with a game list: create a game on one PC, click it on the other. Computer drivers and split-screen players can join on every PC. A network game holds one host and many guest PCs with up to 50 cars in all. Optional invitations through Steam.
 - **Split screen** for up to 4 players on one PC, side by side, one above the other or in quarters.
 - **Controllers:** up to 4 Xbox controllers, analogue steering, rumble.
 - **Big races:** up to 50 cars in Single Race and Tournament on one PC, on tables made of up to 4 x 4 napkins.
 - **Two new tracks,** Coffee and Lemons, painted from scratch in the style of the original.
 - **A wide track,** Breakfast: one road over a table of 3 x 3 napkins, made for big fields. A tournament has thirteen races.
-- **Track editor:** build your own napkins inside the game, with road, hills, ramps, colours and gates, bridges, tunnels, loops, doors and moving parts, ice, mud and syrup, and race on them at once. See [docs/16-strecken-editor.md](docs/16-strecken-editor.md) (German).
+- **Track editor:** build your own napkins inside the game, with road, hills, ramps, colours and gates, bridges, tunnels, loops, doors and moving parts, ice, mud and syrup, and race on them at once.
 - **Turbo ram:** in Tag mode, ramming the glowing car can give you 2.5 times the speed for 3.5 seconds (Off, 1 in 100, 1 in 10, Always).
 - **Borderless full screen** (Alt+Enter), 16:9, anti-aliasing, new menus and HUD, intro that any key skips.
 - **Recording friendly:** a single-player race keeps running while another window is in front.
@@ -140,26 +140,25 @@ The launcher tests need no internet connection; they serve a release from a loca
 - Open: tests on two real PCs and with other graphics cards, long-running tests, a check of all incoming network packets with altered data, your own tracks over the network, more players over the network.
 - Known limits: steering by mouse depends on the frame rate, as in the original. Network games against the original 1.02 are untested.
 
-Details: [docs/00-technischer-bericht.md](docs/00-technischer-bericht.md) and [docs/10-ausbauplan.md](docs/10-ausbauplan.md). Changes per version: [CHANGELOG.md](CHANGELOG.md). How a release is made: [RELEASING.md](RELEASING.md).
+Changes per version: see the [releases](https://github.com/KumaWilson/napkinrace64/releases).
 
 ## Origin and rights
 
 Napkin Race is a 32-bit Windows program by Stein Nygaard (Steinware) from 2003. This port is based on version 1.02, built on 2 February 2009. No source code of the original exists here; this port was written from an analysis of the program.
 
-> **TO BE FILLED IN BY THE PROJECT OWNER BEFORE THIS PAGE GOES PUBLIC**
->
-> - Who made the original game, and on what basis this port may be published: `__________`
-> - Whether the original graphics, models and sounds (`data` folder, 97 files) may be redistributed: `__________`
-> - The sound files name third parties (`intro.wav`: flashkit.com and Q-Music; `c.wav`: another person). Their terms: `__________`
-> - License of the new code, the new tracks and the launcher: `__________` (see `LICENSE-HINWEIS.md`)
->
-> Until this is settled, do not publish a release that contains the original `data` folder. `release.ps1 -OhneOriginaldaten` builds a release without it.
+These questions are not settled yet:
+
+- on what basis this port may be published,
+- whether the original graphics, models and sounds (97 files in `data`) may be passed on. Some of the sound files name third parties, whose terms are not known,
+- which license the new code, the new tracks and the launcher get. None has been chosen so far.
+
+The releases on this site therefore do not contain the original files.
 
 The new tracks Coffee, Lemons and Breakfast are painted entirely by formulas and contain no parts of the original pictures.
 
 ## Report a problem
 
-Open an [issue](https://github.com/OWNER/napkinrace64/issues) and include:
+Open an [issue](https://github.com/KumaWilson/napkinrace64/issues) and include:
 
 - the version (launcher window, or `version.json` in the game folder),
 - what you did and what happened,
@@ -174,4 +173,4 @@ Napkin Race 64 ist eine native 64-Bit-Portierung des Windows-Rennspiels Napkin R
 
 **Netzwerk:** beide PCs ins selbe Netz, dieselbe Version, UDP-Ports 29790 bis 29792. Wenn sich die PCs nicht finden, auf beiden `Firewall freigeben.cmd` als Administrator ausführen.
 
-**Rechte:** Ob die Daten des Originalspiels weitergegeben werden dürfen, ist noch nicht geklärt, siehe [Origin and rights](#origin-and-rights). Die ausführliche Dokumentation unter `docs` ist deutsch.
+**Rechte:** Ob die Daten des Originalspiels weitergegeben werden dürfen, ist noch nicht geklärt, siehe [Origin and rights](#origin-and-rights).
