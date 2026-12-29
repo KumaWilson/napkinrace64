@@ -1,6 +1,6 @@
 # Napkin Race 64
 
-A native 64-bit port of **Napkin Race**, a small Windows racing game from 2009 in which toy cars race across painted paper napkins. The port keeps the original driving and adds what the original never had: more players, more cars, new tracks and a launcher that keeps the game up to date.
+A native 64-bit port of **Napkin Race**, a small Windows racing game from 2003 by Stein Nygaard (Steinware) in which toy cars race across painted paper napkins. The port keeps the original driving and adds what the original never had: more players, more cars, new tracks and a launcher that keeps the game up to date.
 
 > **Status:** work in progress. The game is playable; the port is not declared finished. See [Project status](#project-status).
 
@@ -27,7 +27,7 @@ Pick some, copy them to docs/images/ and link them here.
 
 ## Features
 
-**From the original (version 1.02, 2009)**
+**From the original (version 1.02, built in 2009)**
 
 - Two modes, Tag and Checkpoint, on ten tracks: Berries, Christmas, Flowers, Geese, Heart, Leaves, Marifine, Onions, Plants, Romance.
 - Single Race and Tournament against computer drivers.
@@ -53,12 +53,12 @@ Pick some, copy them to docs/images/ and link them here.
 
 1. Start `NapkinRace64-Setup-<version>.exe`. It holds the launcher and the whole game and is passed on by hand, not through this site.
 2. Windows may warn about an unknown publisher, because the program has no certificate: "More info", then "Run anyway".
-3. Press **Installieren**. The game goes to `%LOCALAPPDATA%\Programs\NapkinRace64`; **Ändern…** under **Optionen** picks another place. No administrator rights are needed. Keep the setup file: it can restore missing files of the 2009 game.
+3. Press **Installieren**. The game goes to `%LOCALAPPDATA%\Programs\NapkinRace64`; **Ändern…** under **Optionen** picks another place. No administrator rights are needed. Keep the setup file: it can restore missing files of the original game.
 4. Press **Spielen**. Later the launcher offers **Aktualisieren** when a new version is out.
 
 The launcher never touches your settings (`userdata`) or the music you put into `Musik\Menu` and `Musik\Rennen`. If an update fails, the previous version stays in place. Without a network connection the installed game still starts.
 
-> **The releases on GitHub are updates only.** They come without the graphics and sounds of the 2009 game (see [Origin and rights](#origin-and-rights)). The launcher uses the ones that are installed already. Without them it asks for the folder of an installed Napkin Race 1.02, checks each of its 97 data files against a list of checksums and copies them. The original installation is not changed.
+> **The releases on GitHub are updates only.** They come without the graphics and sounds of the original game (see [Origin and rights](#origin-and-rights)). The launcher uses the ones that are installed already. Without them it asks for the folder of an installed Napkin Race 1.02, checks each of its 97 data files against a list of checksums and copies them. The original installation is not changed.
 
 ## System requirements
 
@@ -144,7 +144,7 @@ Details: [docs/00-technischer-bericht.md](docs/00-technischer-bericht.md) and [d
 
 ## Origin and rights
 
-Napkin Race was released in 2009 as a 32-bit Windows program (version 1.02, built on 2 February 2009). No source code of the original exists here; this port was written from an analysis of the program.
+Napkin Race is a 32-bit Windows program by Stein Nygaard (Steinware) from 2003. This port is based on version 1.02, built on 2 February 2009. No source code of the original exists here; this port was written from an analysis of the program.
 
 > **TO BE FILLED IN BY THE PROJECT OWNER BEFORE THIS PAGE GOES PUBLIC**
 >
@@ -168,10 +168,10 @@ Open an [issue](https://github.com/OWNER/napkinrace64/issues) and include:
 
 ## Kurzfassung auf Deutsch
 
-Napkin Race 64 ist eine native 64-Bit-Portierung des Windows-Rennspiels Napkin Race von 2009. Neu sind unter anderem das Spiel im lokalen Netz mit Spieleliste, Splitscreen für bis zu 4 Spieler, Xbox-Controller, Rennen mit bis zu 50 Wagen an einem PC, die Strecken Coffee, Lemons und Breakfast, ein Strecken-Editor, die Regel „Turbo ram“ und eigene Musik.
+Napkin Race 64 ist eine native 64-Bit-Portierung des Windows-Rennspiels Napkin Race von Stein Nygaard (Steinware) aus dem Jahr 2003. Neu sind unter anderem das Spiel im lokalen Netz mit Spieleliste, Splitscreen für bis zu 4 Spieler, Xbox-Controller, Rennen mit bis zu 50 Wagen an einem PC, die Strecken Coffee, Lemons und Breakfast, ein Strecken-Editor, die Regel „Turbo ram“ und eigene Musik.
 
 **Installation:** `NapkinRace64-Setup-<Version>.exe` starten, „Installieren“ drücken, danach „Spielen“. Auf GitHub liegen nur Updates. Der Launcher prüft jede Datei, holt später Updates und lässt Einstellungen (`userdata`) und eigene Musik unangetastet. Windows warnt beim ersten Start vor einem unbekannten Herausgeber, weil die Programme nicht signiert sind.
 
 **Netzwerk:** beide PCs ins selbe Netz, dieselbe Version, UDP-Ports 29790 bis 29792. Wenn sich die PCs nicht finden, auf beiden `Firewall freigeben.cmd` als Administrator ausführen.
 
-**Rechte:** Ob die Originaldaten von 2009 weitergegeben werden dürfen, ist noch nicht geklärt, siehe [Origin and rights](#origin-and-rights). Die ausführliche Dokumentation unter `docs` ist deutsch.
+**Rechte:** Ob die Daten des Originalspiels weitergegeben werden dürfen, ist noch nicht geklärt, siehe [Origin and rights](#origin-and-rights). Die ausführliche Dokumentation unter `docs` ist deutsch.
